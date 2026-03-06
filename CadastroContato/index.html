@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Contatos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Cadastro de Contatos</h1>
+
+    <form>
+
+        <label>Nome:</label>
+        <input type="text" name="nome" placeholder="Digite seu nome">
+
+        <label>Email:</label>
+        <input type="text" name="email" placeholder="Digite seu email">
+
+        <label>Telefone:</label>
+        <input type="text" name="telefone" placeholder="Digite seu telefone">
+
+        <p>Sexo:</p>
+        <input type="radio" name="sexo" value="masculino"> Masculino
+        <input type="radio" name="sexo" value="feminino"> Feminino
+
+        <p>Interesses:</p>
+        <input type="checkbox" name="interesse" value="tecnologia"> Tecnologia
+        <input type="checkbox" name="interesse" value="esportes"> Esportes
+        <input type="checkbox" name="interesse" value="musica"> Música
+
+        <p>Cidade:</p>
+        <select name="cidade">
+            <option value="">Selecione</option>
+            <option value="londrina">Londrina</option>
+            <option value="maringa">Maringá</option>
+            <option value="curitiba">Curitiba</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Cadastrar</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
